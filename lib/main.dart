@@ -36,7 +36,7 @@ class _HomeScreenState extends State<HomeScreen> {
   int _page = 0;
   final List<Widget> _screens = [
   HomePage(),
-  Event_Registration(),
+  DepartmentListScreen(),
   Registred_Events(),
   Profile_Page(),
   
